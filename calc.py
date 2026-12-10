@@ -1,4 +1,4 @@
-# python calc
+# Simple python calc
 
 def add(x, y):
     return x+y
